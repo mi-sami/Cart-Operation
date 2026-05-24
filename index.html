@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single+Ink:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Shopping Cart</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <script defer src="./JS/script.js"></script>
+  </head>
+
+
+  <body>
+
+
+    <div class="container-fluid">
+      <div class="container">
+        <h1 class="h2 text-center mt-3">Cart Operation</h1>
+
+        <div class="mt-5 row  justify-content-center align-items-center">
+
+          <div class="col-md-3">
+            <img
+              src="https://thf.bing.com/th/id/OIP.P2B-h91DLp9oo3bd44YrhgHaFj?w=191&h=180&c=7&r=0&o=7&cb=thfc1falcon&pid=1.7&rm=3"
+              alt="macbook"
+              width="200"
+              class="img-fluid mx-auto d-block rounded"
+            />
+            <h2 class="text-center h5 my-2">Apple Macbook</h2>
+          </div>
+
+          <div class="col-md-4">
+            <div class="d-flex  gap-2 ">
+                <button class="btn btn-danger px-4 ">Remove</button>
+                <input id="Macbook-count" type="text" class="text-center form-control" name="" id="" value="1">
+                <button class="btn btn-success px-4">Add</button>
+            </div>
+
+          </div>
+
+          <div class="col-md-5">
+            <h3 class="text-center h5 text-muted">$ <span id="macbook-total">1299</span></h3>
+          </div>
+        </div>
+
+        <div class="mt-5 row justify-content-center align-items-center">
+          <div class="col-md-3">
+            <img
+              src="https://tse4.mm.bing.net/th/id/OIP.33CYPbzBoDJ-HpzseoU64gHaHa?cb=thfc1falcon&rs=1&pid=ImgDetMain&o=7&rm=3"
+              alt="macbook "
+              width="170"
+              class="img-fluid mx-auto d-block rounded"
+            />
+            <h2 class="text-center h5 my-2">iphone 17 pro max</h2>
+          </div>
+
+
+          <div class="col-md-4">
+            <div class="d-flex  gap-2 ">
+                <button class="btn btn-danger px-4 ">Remove</button>
+                <input id="iphone-17-count" type="text" class="text-center form-control" name="" id="" value="1">
+                <button class="btn btn-success px-4">Add</button>
+            </div>
+          </div>
+
+          <div class="col-md-5">
+            <h3 class="text-center h5 text-muted">$ <span id="iphone17-total">799</span></h3>
+          </div>
+        </div>
+
+        <div class="mt-5 row justify-content-center align-items-center">
+          <div class="col-md-3">
+            <img
+              src="https://thf.bing.com/th/id/OIP.1spsqUf3-IF3N_pcvxYt7AHaHa?w=168&h=180&c=7&r=0&o=7&cb=thfc1falcon&pid=1.7&rm=3"
+              alt="macbook "
+              width="170"
+              class="img-fluid mx-auto d-block rounded"
+            />
+           <h2 class="text-center h5 my-2">One plus 13r</h2>
+          </div>
+
+
+          <div class="col-md-4">
+            <div class="d-flex  gap-2 ">
+                <button class="btn btn-danger px-4 ">Remove</button>
+                <input id="Oneplus-13r-count" type="text" class="text-center form-control" name="" id="" value="1">
+                <button class="btn btn-success px-4">Add</button>
+            </div>
+          </div>
+
+          <div class="col-md-5">
+            <h3 class="text-center h5 text-muted">$ <span id="Oneplus13r-total">450</span></h3>
+          </div>
+
+        </div>
+
+        <div class="mt-5 row justify-content-center align-items-center">
+          <div class="col-md-3">
+            <img
+              src="https://thf.bing.com/th/id/OIP.p1kUiqwrdv5MmpTrd0wO1wHaHc?w=161&h=180&c=7&r=0&o=7&cb=thfc1falcon&pid=1.7&rm=3"
+              alt="macbook "
+              width="180"
+              class="img-fluid mx-auto d-block rounded"
+            />
+            
+             <h2 class="text-center h5 my-2">Samsung S24 Ultra</h2>
+          </div>
+
+          <div class="col-md-4">
+            <div class="d-flex  gap-2 ">
+                <button class="btn btn-danger px-4 ">Remove</button>
+                <input id="Samsung-s24-count" type="text" class="text-center form-control" name="" id="" value="1">
+                <button class="btn btn-success px-4">Add</button>
+            </div>
+          </div>
+
+          <div class="col-md-5">
+            <h3 class="text-center h5 text-muted">$ <span id="s24ultra-total">799</span></h3>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </body>
+</html>

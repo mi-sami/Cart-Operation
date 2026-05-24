@@ -1,0 +1,13 @@
+*{
+    font-family: "Roboto Condensed", sans-serif;
+}
+
+.pt-md-100{
+    padding-top: 0;
+}
+
+@media (min-width: 768px){
+    .pt-md-100{
+        padding-top:80px;
+    }
+}
