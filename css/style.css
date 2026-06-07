@@ -2,12 +2,12 @@
     font-family: "Roboto Condensed", sans-serif;
 }
 
-.pt-md-100{
-    padding-top: 0;
+.ps-md-12{
+    padding-left: 120px;
 }
 
-@media (min-width: 768px){
-    .pt-md-100{
-        padding-top:80px;
+@media (max-width: 768px){
+    .ps-md-12{
+        padding-left: 0;
     }
 }
